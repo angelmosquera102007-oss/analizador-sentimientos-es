@@ -1,0 +1,11 @@
+{
+  "excelente": 1.0, "genial": 0.9, "increible": 0.9, "fantastico": 0.9,
+  "bueno": 0.6, "buena": 0.6, "feliz": 0.8, "contento": 0.7, "satisfecho": 0.7,
+  "rapido": 0.5, "amable": 0.6, "recomiendo": 0.7, "encanta": 0.8, "gusta": 0.6,
+  "perfecto": 0.9, "util": 0.5, "comodo": 0.5, "confiable": 0.6,
+  "terrible": -1.0, "pesimo": -1.0, "malo": -0.6, "mala": -0.6, "horrible": -0.9,
+  "triste": -0.6, "enojado": -0.7, "decepcionado": -0.8, "lento": -0.5, "caro": -0.4,
+  "defectuoso": -0.8, "molesto": -0.6, "odio": -0.9, "decepcion": -0.8,
+  "problema": -0.4, "falla": -0.5, "gusto": 0.6, "gustan": 0.6,
+  "demora": -0.4, "retraso": -0.4
+}
